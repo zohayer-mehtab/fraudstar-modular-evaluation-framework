@@ -62,7 +62,7 @@ Its header contains development terminology that should be read alongside the cu
 ## Attribution
 
 The implementation builds on established tabular learning methods and their software libraries.
-The related [Attentive-SubTab repository](https://github.com/zohayer-mehtab/attentive-subtab-fraud-detection) documents an earlier implementation.
+
 This repository preserves its own code and experiment records.
 Further release details belong in versioned release notes.
 
