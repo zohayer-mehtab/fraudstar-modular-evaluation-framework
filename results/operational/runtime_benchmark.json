@@ -1,0 +1,65 @@
+{
+  "hardware": {
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "vram_gb": 8.0,
+    "batch_size": 4096,
+    "n_features": 421,
+    "n_train": 377946
+  },
+  "models": {
+    "XGBoost": {
+      "train_sec": 12.83,
+      "infer_ms_per_1k": 2.214,
+      "best_iteration": 514
+    },
+    "CatBoost": {
+      "train_sec": 30.61,
+      "infer_ms_per_1k": 1.515,
+      "best_iteration": 243
+    },
+    "Monolithic AE": {
+      "inference_params": 6344705,
+      "pretrain_sec": 22.36,
+      "finetune_sec": 22.31,
+      "train_sec": 44.67,
+      "finetune_epochs": 14,
+      "best_val_prauc": 0.4831,
+      "infer_gpu_ms_per_1k": 0.787,
+      "infer_e2e_ms_per_1k": 1.117
+    },
+    "Attentive-SubTab (App. 1)": {
+      "inference_params": 20968961,
+      "pretrain_sec": 82.3,
+      "finetune_sec": 64.94,
+      "train_sec": 147.23,
+      "finetune_epochs": 12,
+      "best_val_prauc": 0.4859,
+      "infer_gpu_ms_per_1k": 2.746,
+      "infer_e2e_ms_per_1k": 3.453
+    },
+    "Attentive-SubTab (App. 2)": {
+      "inference_params": 20968961,
+      "pretrain_sec": 196.53,
+      "finetune_sec": 60.58,
+      "train_sec": 257.11,
+      "finetune_epochs": 12,
+      "best_val_prauc": 0.4581,
+      "infer_gpu_ms_per_1k": 2.831,
+      "infer_e2e_ms_per_1k": 4.174,
+      "isoforest_sec": 19.71,
+      "total_with_if_sec": 276.82
+    },
+    "Attentive-SubTab + Graph (App. 3)": {
+      "inference_params": 21232641,
+      "pretrain_sec": 194.61,
+      "finetune_sec": 161.26,
+      "train_sec": 355.87,
+      "finetune_epochs": 11,
+      "best_val_prauc": 0.4508,
+      "infer_gpu_ms_per_1k": 22.796,
+      "infer_e2e_ms_per_1k": 26.254,
+      "isoforest_sec": 19.71,
+      "total_with_if_sec": 375.58
+    }
+  }
+}

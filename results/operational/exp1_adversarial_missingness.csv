@@ -1,0 +1,5 @@
+blackout_subset,subset_idx_0based,n_cols,ours_clean_prauc,ours_degraded_prauc,ours_rel_change_pct,ours_degraded_auroc,xgb_clean_prauc,xgb_degraded_prauc,xgb_rel_change_pct,xgb_degraded_auroc
+S1,0,211,0.392182,0.265736,-32.24,0.798966,0.477168,0.214948,-54.95,0.545422
+S2,1,211,0.392182,0.319196,-18.61,0.834666,0.477168,0.440596,-7.66,0.859642
+S3,2,211,0.392182,0.350862,-10.54,0.831916,0.477168,0.42716,-10.48,0.862467
+S4,3,211,0.392182,0.254486,-35.11,0.739025,0.477168,0.128059,-73.16,0.667911

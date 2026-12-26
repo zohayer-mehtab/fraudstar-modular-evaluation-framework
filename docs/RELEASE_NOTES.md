@@ -1,13 +1,13 @@
-# Initial repository preparation
+# v0.1.0
 
-This release package contains the current implementation references and selected aggregate archives.
-Documentation was written as operating instructions.
-It does not reproduce the manuscript abstract or section prose.
-No paper PDF, manuscript source, or manuscript figures are included.
+Initial public research-code snapshot.
 
-The README structure was informed by the public OpenAI consistency_models and Google DeepMind alphafold repositories.
-No code or prose was copied from those repositories.
+Includes the preserved model implementations, portable launcher, archived run configurations, aggregate benchmark and ablation CSV files, and saved runtime and blackout outputs.
+EXPERIMENT_MAP.md links these records to manuscript tables and identifies separately held profiling inputs.
 
-A code repository is a software distribution.
-Its relationship to associated manuscripts should be disclosed according to the target journal's requirements.
-Publication status is not asserted in this repository.
+The original model scripts were used in the completed research experiments.
+No new model, training, or smoke-test runs were performed for this release.
+The original exact dependency lock is unavailable. requirements.txt lists dependencies without claiming a validated historical environment.
+
+The README describes the study independently and does not reproduce manuscript passages.
+Apache-2.0 applies to the project code.

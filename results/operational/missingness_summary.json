@@ -1,0 +1,72 @@
+{
+  "seed": 42,
+  "dataset": "ieee_cis",
+  "label_frac": 1.0,
+  "primary_blackout": "S2 (subsets[1], 211 cols zeroed at test time)",
+  "xgb": {
+    "clean_prauc": 0.4772,
+    "s2_degraded_prauc": 0.4406,
+    "s2_rel_change_pct": -7.7,
+    "train_sec": 12.83
+  },
+  "attentive_subtab": {
+    "clean_prauc": 0.3922,
+    "s2_degraded_prauc": 0.3192,
+    "s2_rel_change_pct": -18.6,
+    "train_sec": 469.01
+  },
+  "all_subsets": [
+    {
+      "blackout_subset": "S1",
+      "subset_idx_0based": 0,
+      "n_cols": 211,
+      "ours_clean_prauc": 0.392182,
+      "ours_degraded_prauc": 0.265736,
+      "ours_rel_change_pct": -32.24,
+      "ours_degraded_auroc": 0.798966,
+      "xgb_clean_prauc": 0.477168,
+      "xgb_degraded_prauc": 0.214948,
+      "xgb_rel_change_pct": -54.95,
+      "xgb_degraded_auroc": 0.545422
+    },
+    {
+      "blackout_subset": "S2",
+      "subset_idx_0based": 1,
+      "n_cols": 211,
+      "ours_clean_prauc": 0.392182,
+      "ours_degraded_prauc": 0.319196,
+      "ours_rel_change_pct": -18.61,
+      "ours_degraded_auroc": 0.834666,
+      "xgb_clean_prauc": 0.477168,
+      "xgb_degraded_prauc": 0.440596,
+      "xgb_rel_change_pct": -7.66,
+      "xgb_degraded_auroc": 0.859642
+    },
+    {
+      "blackout_subset": "S3",
+      "subset_idx_0based": 2,
+      "n_cols": 211,
+      "ours_clean_prauc": 0.392182,
+      "ours_degraded_prauc": 0.350862,
+      "ours_rel_change_pct": -10.54,
+      "ours_degraded_auroc": 0.831916,
+      "xgb_clean_prauc": 0.477168,
+      "xgb_degraded_prauc": 0.42716,
+      "xgb_rel_change_pct": -10.48,
+      "xgb_degraded_auroc": 0.862467
+    },
+    {
+      "blackout_subset": "S4",
+      "subset_idx_0based": 3,
+      "n_cols": 211,
+      "ours_clean_prauc": 0.392182,
+      "ours_degraded_prauc": 0.254486,
+      "ours_rel_change_pct": -35.11,
+      "ours_degraded_auroc": 0.739025,
+      "xgb_clean_prauc": 0.477168,
+      "xgb_degraded_prauc": 0.128059,
+      "xgb_rel_change_pct": -73.16,
+      "xgb_degraded_auroc": 0.667911
+    }
+  ]
+}

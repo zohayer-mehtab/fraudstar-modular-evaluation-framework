@@ -1,0 +1,324 @@
+[
+  {
+    "summary": "results/ablation/monolithic/results_summary.csv",
+    "configuration": null,
+    "label_fractions": [
+      "1.0"
+    ],
+    "models": [
+      "Attentive-SubTab(monolithic)"
+    ],
+    "manuscript": "Table 4, Tracks 1\u20132"
+  },
+  {
+    "summary": "results/ablation/no_attn_fusion/results_summary.csv",
+    "configuration": null,
+    "label_fractions": [
+      "1.0"
+    ],
+    "models": [
+      "Attentive-SubTab(mean-pool)"
+    ],
+    "manuscript": "Table 4, Tracks 1\u20132"
+  },
+  {
+    "summary": "results/ablation/no_imb_weight/results_summary.csv",
+    "configuration": null,
+    "label_fractions": [
+      "1.0"
+    ],
+    "models": [
+      "Attentive-SubTab"
+    ],
+    "manuscript": "Table 4, Tracks 1\u20132"
+  },
+  {
+    "summary": "results/ablation/no_pretrain/results_summary.csv",
+    "configuration": null,
+    "label_fractions": [
+      "1.0"
+    ],
+    "models": [
+      "Attentive-SubTab"
+    ],
+    "manuscript": "Table 4, Tracks 1\u20132"
+  },
+  {
+    "summary": "results/ablation/no_swap_noise/results_summary.csv",
+    "configuration": null,
+    "label_fractions": [
+      "1.0"
+    ],
+    "models": [
+      "Attentive-SubTab"
+    ],
+    "manuscript": "Table 4, Tracks 1\u20132"
+  },
+  {
+    "summary": "results/results_baf/results_baf_app1_100_percent/results_baf_app1_100_percent/results_summary.csv",
+    "configuration": "configs/results_baf/results_baf_app1_100_percent/results_baf_app1_100_percent/config.json",
+    "label_fractions": [
+      "1.0"
+    ],
+    "models": [
+      "Attentive-SubTab",
+      "catboost",
+      "hyphatia",
+      "lightgbm",
+      "scarf",
+      "tabnet",
+      "vime",
+      "xgboost"
+    ],
+    "manuscript": "Table 2; Table 4 Track 3 where applicable"
+  },
+  {
+    "summary": "results/results_baf/results_baf_app1_1_percent/results_summary.csv",
+    "configuration": "configs/results_baf/results_baf_app1_1_percent/config.json",
+    "label_fractions": [
+      "0.01"
+    ],
+    "models": [
+      "Attentive-SubTab",
+      "catboost",
+      "hyphatia",
+      "lightgbm",
+      "scarf",
+      "tabnet",
+      "vime",
+      "xgboost"
+    ],
+    "manuscript": "Table 2; Table 4 Track 3 where applicable"
+  },
+  {
+    "summary": "results/results_baf/results_baf_app1_5_percent/results_summary.csv",
+    "configuration": "configs/results_baf/results_baf_app1_5_percent/config.json",
+    "label_fractions": [
+      "0.05"
+    ],
+    "models": [
+      "Attentive-SubTab",
+      "catboost",
+      "hyphatia",
+      "lightgbm",
+      "scarf",
+      "tabnet",
+      "vime",
+      "xgboost"
+    ],
+    "manuscript": "Table 2; Table 4 Track 3 where applicable"
+  },
+  {
+    "summary": "results/results_baf/results_baf_app2_1_percent/results_baf_app2_1_percent/results_summary.csv",
+    "configuration": "configs/results_baf/results_baf_app2_1_percent/results_baf_app2_1_percent/config.json",
+    "label_fractions": [
+      "0.01"
+    ],
+    "models": [
+      "Attentive-SubTab"
+    ],
+    "manuscript": "Table 2; Table 4 Track 3 where applicable"
+  },
+  {
+    "summary": "results/results_baf/results_baf_app2_5_percent/results_baf_app2_5_percent/results_summary.csv",
+    "configuration": "configs/results_baf/results_baf_app2_5_percent/results_baf_app2_5_percent/config.json",
+    "label_fractions": [
+      "0.05"
+    ],
+    "models": [
+      "RiskGuided-Attentive-SubTab"
+    ],
+    "manuscript": "Table 2; Table 4 Track 3 where applicable"
+  },
+  {
+    "summary": "results/results_baf/results_baf_app3_1_percent/results_baf_app3_1_percent/results_summary.csv",
+    "configuration": "configs/results_baf/results_baf_app3_1_percent/results_baf_app3_1_percent/config.json",
+    "label_fractions": [
+      "0.01"
+    ],
+    "models": [
+      "RiskGuided-Graph-Attentive-SubTab"
+    ],
+    "manuscript": "Table 2; Table 4 Track 3 where applicable"
+  },
+  {
+    "summary": "results/results_baf/results_baf_app3_5_percent/results_baf_app3_5_percent/results_summary.csv",
+    "configuration": "configs/results_baf/results_baf_app3_5_percent/results_baf_app3_5_percent/config.json",
+    "label_fractions": [
+      "0.05"
+    ],
+    "models": [
+      "RiskGuided-Graph-Attentive-SubTab"
+    ],
+    "manuscript": "Table 2; Table 4 Track 3 where applicable"
+  },
+  {
+    "summary": "results/results_home_credit/results_home_credit_app1_100_percent/results_summary.csv",
+    "configuration": "configs/results_home_credit/results_home_credit_app1_100_percent/config.json",
+    "label_fractions": [
+      "1.0"
+    ],
+    "models": [
+      "Attentive-SubTab",
+      "catboost",
+      "hyphatia",
+      "lightgbm",
+      "scarf",
+      "tabnet",
+      "vime",
+      "xgboost"
+    ],
+    "manuscript": "Table 2; Table 4 Track 3 where applicable"
+  },
+  {
+    "summary": "results/results_home_credit/results_home_credit_app1_1_percent/results_summary.csv",
+    "configuration": "configs/results_home_credit/results_home_credit_app1_1_percent/config.json",
+    "label_fractions": [
+      "0.01"
+    ],
+    "models": [
+      "Attentive-SubTab",
+      "catboost",
+      "hyphatia",
+      "lightgbm",
+      "tabnet",
+      "xgboost"
+    ],
+    "manuscript": "Table 2; Table 4 Track 3 where applicable"
+  },
+  {
+    "summary": "results/results_home_credit/results_home_credit_app1_5_percent/results_summary.csv",
+    "configuration": "configs/results_home_credit/results_home_credit_app1_5_percent/config.json",
+    "label_fractions": [
+      "0.05"
+    ],
+    "models": [
+      "Attentive-SubTab",
+      "catboost",
+      "hyphatia",
+      "lightgbm",
+      "tabnet",
+      "xgboost"
+    ],
+    "manuscript": "Table 2; Table 4 Track 3 where applicable"
+  },
+  {
+    "summary": "results/results_home_credit/results_home_credit_app2_1_percent/results_summary.csv",
+    "configuration": "configs/results_home_credit/results_home_credit_app2_1_percent/config.json",
+    "label_fractions": [
+      "0.01"
+    ],
+    "models": [
+      "RiskGuided-Attentive-SubTab"
+    ],
+    "manuscript": "Table 2; Table 4 Track 3 where applicable"
+  },
+  {
+    "summary": "results/results_home_credit/results_home_credit_app2_5_percent/results_summary.csv",
+    "configuration": "configs/results_home_credit/results_home_credit_app2_5_percent/config.json",
+    "label_fractions": [
+      "0.05"
+    ],
+    "models": [
+      "RiskGuided-Attentive-SubTab"
+    ],
+    "manuscript": "Table 2; Table 4 Track 3 where applicable"
+  },
+  {
+    "summary": "results/results_home_credit/results_home_credit_app3_1_percent/results_summary.csv",
+    "configuration": "configs/results_home_credit/results_home_credit_app3_1_percent/config.json",
+    "label_fractions": [
+      "0.01"
+    ],
+    "models": [
+      "Graph-Attentive-SubTab",
+      "catboost",
+      "hyphatia",
+      "lightgbm",
+      "scarf",
+      "tabnet",
+      "vime",
+      "xgboost"
+    ],
+    "manuscript": "Table 2; Table 4 Track 3 where applicable"
+  },
+  {
+    "summary": "results/results_home_credit/results_home_credit_app3_5_percent/results_summary.csv",
+    "configuration": "configs/results_home_credit/results_home_credit_app3_5_percent/config.json",
+    "label_fractions": [
+      "0.05"
+    ],
+    "models": [
+      "Graph-Attentive-SubTab",
+      "catboost",
+      "hyphatia",
+      "lightgbm",
+      "scarf",
+      "tabnet",
+      "vime",
+      "xgboost"
+    ],
+    "manuscript": "Table 2; Table 4 Track 3 where applicable"
+  },
+  {
+    "summary": "results/results_ieee_cis/results_ieee_cis_app3_1_percent/results_summary.csv",
+    "configuration": "configs/results_ieee_cis/results_ieee_cis_app3_1_percent/config.json",
+    "label_fractions": [
+      "0.01"
+    ],
+    "models": [
+      "RiskGuided-Graph-Attentive-SubTab"
+    ],
+    "manuscript": "Table 2; Table 4 Track 3 where applicable"
+  },
+  {
+    "summary": "results/results_ieee_cis/results_ieee_cis_app3_5_percent/results_summary.csv",
+    "configuration": "configs/results_ieee_cis/results_ieee_cis_app3_5_percent/config.json",
+    "label_fractions": [
+      "0.05"
+    ],
+    "models": [
+      "RiskGuided-Graph-Attentive-SubTab",
+      "catboost",
+      "hyphatia",
+      "lightgbm",
+      "scarf",
+      "tabnet",
+      "vime",
+      "xgboost"
+    ],
+    "manuscript": "Table 2; Table 4 Track 3 where applicable"
+  },
+  {
+    "summary": "results/results_ieee_cis/results_v2_approach1_1_5_100/results_summary.csv",
+    "configuration": "configs/results_ieee_cis/results_v2_approach1_1_5_100/config.json",
+    "label_fractions": [
+      "0.01",
+      "0.05",
+      "1.0"
+    ],
+    "models": [
+      "Attentive-SubTab",
+      "catboost",
+      "hyphatia",
+      "lightgbm",
+      "scarf",
+      "tabnet",
+      "vime",
+      "xgboost"
+    ],
+    "manuscript": "Table 2; Table 4 Track 3 where applicable"
+  },
+  {
+    "summary": "results/results_ieee_cis/results_v3_approach_2_1_5_percent/results_summary.csv",
+    "configuration": "configs/results_ieee_cis/results_v3_approach_2_1_5_percent/config.json",
+    "label_fractions": [
+      "0.01",
+      "0.05"
+    ],
+    "models": [
+      "RiskGuided-Attentive-SubTab"
+    ],
+    "manuscript": "Table 2; Table 4 Track 3 where applicable"
+  }
+]

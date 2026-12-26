@@ -6,6 +6,16 @@ The repository includes independent subset encoders, attention fusion, risk guid
 Seven baseline implementations support comparisons across three financial datasets.
 Saved summaries and run settings provide an entry point for checking results.
 
+## Study scope
+
+FraudStar evaluates related learning configurations across transaction fraud, account fraud, and credit default datasets.
+The experiments vary label availability and compare neural configurations with seven baselines.
+Component ablations, paired comparisons, inference measurements, attention profiles, and feature blackouts examine different aspects of performance.
+
+This repository accompanies that evaluation with source code, archived settings, and aggregate outputs.
+[The experiment map](docs/EXPERIMENT_MAP.md) connects those records to the manuscript tables.
+The original archive names identify the evaluated configurations throughout.
+
 ## Start with the saved outputs
 
 Read [the reproduction guide](docs/REPRODUCIBILITY.md) before launching experiments.

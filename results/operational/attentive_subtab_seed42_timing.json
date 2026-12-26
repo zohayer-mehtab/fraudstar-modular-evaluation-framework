@@ -1,0 +1,7 @@
+{
+  "pretrain_sec": 193.48,
+  "finetune_sec": 275.52,
+  "total_train_sec": 469.01,
+  "finetune_epochs": 20,
+  "val_best_prauc": 0.489805
+}

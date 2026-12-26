@@ -1,0 +1,7 @@
+model,train_sec,infer_ms_per_1k,best_iteration,inference_params,pretrain_sec,finetune_sec,finetune_epochs,best_val_prauc,infer_gpu_ms_per_1k,infer_e2e_ms_per_1k,isoforest_sec,total_with_if_sec
+XGBoost,12.83,2.214,514.0,,,,,,,,,
+CatBoost,30.61,1.515,243.0,,,,,,,,,
+Monolithic AE,44.67,,,6344705.0,22.36,22.31,14.0,0.4831,0.787,1.117,,
+Attentive-SubTab (App. 1),147.23,,,20968961.0,82.3,64.94,12.0,0.4859,2.746,3.453,,
+Attentive-SubTab (App. 2),257.11,,,20968961.0,196.53,60.58,12.0,0.4581,2.831,4.174,19.71,276.82
+Attentive-SubTab + Graph (App. 3),355.87,,,21232641.0,194.61,161.26,11.0,0.4508,22.796,26.254,19.71,375.58
