@@ -77,8 +77,7 @@ If you use this software, please cite the repository.
 @software{mehtab_fraudstar_2026,
   author = {Mehtab, Zohayer and Jarif, Saad and Rahman, Samiur and Mobin, Md. Iftekharul},
   title = {{FraudStar} modular evaluation framework},
-  year = {2026},
-  url = {https://github.com/zohayer-mehtab/fraudstar-modular-evaluation-framework}
+  year = {2026}
 }
 ```
 
