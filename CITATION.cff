@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite this repository."
+type: software
+title: "FraudStar modular evaluation framework"
+authors:
+  - family-names: Mehtab
+    given-names: Zohayer
+  - family-names: Jarif
+    given-names: Saad
+  - family-names: Rahman
+    given-names: Samiur
+  - family-names: Mobin
+    given-names: "Md. Iftekharul"
+repository-code: "https://github.com/zohayer-mehtab/fraudstar-modular-evaluation-framework"
+url: "https://github.com/zohayer-mehtab/fraudstar-modular-evaluation-framework"
+license: Apache-2.0

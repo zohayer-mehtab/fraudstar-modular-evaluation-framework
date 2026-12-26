@@ -49,7 +49,7 @@ A single seed is an example command, not the complete benchmark.
 | Path | Purpose |
 | --- | --- |
 | reference/ | Preserved training and operational scripts |
-| tools/run_experiment.py | Portable dataset path and batch-size launcher |
+| tools/run_experiment.py | Runs training using your dataset folder and chosen batch size |
 | configs/ | Archived run settings |
 | results/ | Aggregate result CSV files |
 | SOURCE_MANIFEST.json | Source checksums |
@@ -68,3 +68,19 @@ Further release details belong in versioned release notes.
 
 The project code is licensed under [Apache-2.0](LICENSE).
 Dataset access follows each provider's terms.
+
+## Citation
+
+If you use this software, please cite the repository.
+
+```bibtex
+@software{mehtab_fraudstar_2026,
+  author = {Mehtab, Zohayer and Jarif, Saad and Rahman, Samiur and Mobin, Md. Iftekharul},
+  title = {{FraudStar} modular evaluation framework},
+  year = {2026},
+  url = {https://github.com/zohayer-mehtab/fraudstar-modular-evaluation-framework}
+}
+```
+
+This citation identifies the software repository.
+Paper publication details and an archival DOI can be added when available.
