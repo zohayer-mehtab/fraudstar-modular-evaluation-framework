@@ -1,0 +1,14 @@
+[
+  {
+    "path": "reference/attentive_subtab_v2_core.py",
+    "sha256": "999283ab8da5109e7a5d346861b37413739ebb761bcdf43e705b15d4db21c440"
+  },
+  {
+    "path": "reference/attentive_subtab_v3_graph.py",
+    "sha256": "22c918a9b56f165eb7fd1e8887b10ea605ee2d65c377ba47a1f2d4643b1cf663"
+  },
+  {
+    "path": "reference/q1_operational_experiments.py",
+    "sha256": "18c36ec18cc7b9aeaa7468cb31d62960c00e644d5b6d8ca9b0e9fa723238e203"
+  }
+]

@@ -1,0 +1,16 @@
+label_frac,vs,metric,ours_mean,theirs_mean,wilcoxon_p
+0.01,xgboost,PR-AUC,0.1398,0.1658,0.00195
+0.01,xgboost,Capture@1%,0.03,0.0383,0.00195
+0.01,xgboost,Recall,0.3714,0.3905,0.49219
+0.01,lightgbm,PR-AUC,0.1398,0.1314,0.06445
+0.01,lightgbm,Capture@1%,0.03,0.0269,0.06445
+0.01,lightgbm,Recall,0.3714,0.411,0.23242
+0.01,catboost,PR-AUC,0.1398,0.1582,0.00195
+0.01,catboost,Capture@1%,0.03,0.0365,0.00586
+0.01,catboost,Recall,0.3714,0.3669,0.8457
+0.01,tabnet,PR-AUC,0.1398,0.118,0.00195
+0.01,tabnet,Capture@1%,0.03,0.0185,0.00195
+0.01,tabnet,Recall,0.3714,0.3951,0.55664
+0.01,hyphatia,PR-AUC,0.1398,0.1423,0.23242
+0.01,hyphatia,Capture@1%,0.03,0.0289,0.49219
+0.01,hyphatia,Recall,0.3714,0.3594,0.49219

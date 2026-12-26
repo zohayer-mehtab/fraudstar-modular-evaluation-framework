@@ -1,0 +1,2 @@
+label_frac,model,AUROC,PR-AUC,Precision,Recall,F1,Macro-F1,MCC,BalAcc,Capture@1%,Capture@5%,Prec@1%
+0.05,RiskGuided-Attentive-SubTab,0.8211 ± 0.0203,0.1045 ± 0.0115,0.1983 ± 0.0397,0.1542 ± 0.0754,0.1557 ± 0.0290,0.5722 ± 0.0132,0.1552 ± 0.0234,0.5719 ± 0.0340,0.1418 ± 0.0141,0.3672 ± 0.0250,0.1985 ± 0.0198

@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+data/
+outputs/
+*.npz
+*.pt
+*.pth
+.env
+.idea/
+catboost_info/

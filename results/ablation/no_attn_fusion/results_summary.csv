@@ -1,0 +1,2 @@
+label_frac,seeds_completed,model,AUROC,PR-AUC,Precision,Recall,F1,Macro-F1,MCC,BalAcc,Capture@1%,Capture@5%,Prec@1%
+1.0,10,Attentive-SubTab(mean-pool),0.8253 ± 0.0174,0.4058 ± 0.0079,0.4821 ± 0.0300,0.3736 ± 0.0108,0.4202 ± 0.0065,0.7009 ± 0.0036,0.4061 ± 0.0095,0.6796 ± 0.0046,0.2285 ± 0.0070,0.4673 ± 0.0032,0.7865 ± 0.0241
