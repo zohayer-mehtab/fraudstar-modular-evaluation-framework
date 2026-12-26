@@ -36,8 +36,8 @@ python -m venv .venv
 python -m pip install -r requirements.txt
 ```
 
-Dependencies are declared without an environment lock.
-The original training environment has not been recovered as an exact package specification.
+Installed versions have been recovered from the author's Conda environment.
+See [the environment snapshot](environment/README.md) for package versions and installation notes.
 
 ## Run an experiment
 

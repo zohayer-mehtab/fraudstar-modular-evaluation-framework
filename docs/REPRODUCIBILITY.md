@@ -47,3 +47,7 @@ No operational or training experiments were executed to prepare this repository.
 
 Release preparation verifies source syntax, preserved-source hashes, and archive presence.
 An end-to-end training validation and exact environment reconstruction remain outstanding.
+
+## Recovered environment
+
+The installed subtab_env package inventory and Conda export are available in [environment/](../environment/README.md). These capture the environment on 26 December 2026. Historical per-run package versions remain unconfirmed. No installation or model validation was run during recovery.
