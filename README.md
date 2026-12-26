@@ -66,5 +66,5 @@ The related [Attentive-SubTab repository](https://github.com/zohayer-mehtab/atte
 This repository preserves its own code and experiment records.
 Further release details belong in versioned release notes.
 
-Licensing is pending author approval.
+The project code is licensed under [Apache-2.0](LICENSE).
 Dataset access follows each provider's terms.
